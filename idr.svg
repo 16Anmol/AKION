@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <defs>
+    <linearGradient id="faceTop2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B1A"/>
+      <stop offset="100%" stop-color="#E85A00"/>
+    </linearGradient>
+    <linearGradient id="faceLeft2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A1A1A"/>
+      <stop offset="100%" stop-color="#2E2E2E"/>
+    </linearGradient>
+    <linearGradient id="faceRight2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8C42"/>
+      <stop offset="100%" stop-color="#FF6B1A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Cube icon -->
+  <polygon points="40,8 68,24 40,40 12,24" fill="url(#faceTop2)"/>
+  <polygon points="12,24 40,40 40,68 12,52" fill="url(#faceLeft2)"/>
+  <polygon points="40,40 68,24 68,52 40,68" fill="url(#faceRight2)"/>
+  <polygon points="60,18 68,24 60,28" fill="#1A1A1A" opacity="0.5"/>
+  <line x1="40" y1="8" x2="12" y2="24" stroke="white" stroke-width="0.8" opacity="0.4"/>
+  <line x1="40" y1="8" x2="68" y2="24" stroke="white" stroke-width="0.8" opacity="0.6"/>
+  <line x1="40" y1="40" x2="40" y2="68" stroke="white" stroke-width="0.8" opacity="0.3"/>
+
+  <!-- IDR wordmark -->
+  <text x="86" y="34" font-family="'Georgia', serif" font-weight="700" font-size="26" fill="#1A1A1A" letter-spacing="4">IDR</text>
+
+  <!-- Divider -->
+  <line x1="86" y1="44" x2="310" y2="44" stroke="#FF6B1A" stroke-width="1.5"/>
+
+  <!-- Full name -->
+  <text x="86" y="60" font-family="'Georgia', serif" font-size="11" fill="#1A1A1A" letter-spacing="2.2">INSTITUTE OF DIGITAL RISK</text>
+</svg>
